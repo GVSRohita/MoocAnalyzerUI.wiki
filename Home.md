@@ -35,7 +35,7 @@ Description: The enhanced user-friendly pages are developed for the end user. Mu
 ## About us: 
 <img width="1080" alt="about us" src="https://user-images.githubusercontent.com/22124420/70023167-2333e700-155c-11ea-8eb6-319122e92052.PNG">
 ## Implementation: 
-The code for the increment is found in github here: https://github.com/GVSRohita/MoocAnalyzerUI 
+The code for the increment is found in github here: https://github.com/GVSRohita/MoocAnpalyzerUI 
 ## Videos related to the project can be found here:
 https://www.youtube.com/watch?v=pcdSK1f2X-w&feature=youtu.be
 https://www.youtube.com/watch?v=DhPHqkXOlAk&feature=youtu.be
