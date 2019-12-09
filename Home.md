@@ -96,10 +96,9 @@ This application has a lot of focus areas where it can be developed in the futur
 
 ## Responsibilities: 
 * Rohita: Created the user database structure in firebase database. Storing the information related to the user’s photos clicked which the user watches in the database. Showing the graph based on the emotions detected. Also, worked on the styling of the application. 
-* Working on the admin functionality where the video admin can see the cumulative emotions of all users
 * Madhuri:  Worked on the camera integration clicked pictures at respective places and worked on the service integration
 * Sahaja: Focused on U.I. changes wherever needed and worked on the integration part
-* Udaya: Worked on the admin functionality
+* Udaya: Working on the admin functionality where the video admin can see the cumulative emotions of all users.
 
 ## Code reference:
 
