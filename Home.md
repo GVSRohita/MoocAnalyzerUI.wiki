@@ -39,35 +39,66 @@ The graph page displays the graph of the end user's emotions captured and shows 
 <img width="1080" alt="graph-user" src="https://user-images.githubusercontent.com/22124420/70401315-b5246f80-19f4-11ea-897a-9227fb198f42.PNG">
 
 ### Admin Module:
+
 Secondly, let's see how the application works from the admin's perspective.
+
 **Login:**
 
-There are certain 
+There is a certain credential given to the admin from where he/she only can login if admin.
+
 <img width="1080" alt="login-admin" src="https://user-images.githubusercontent.com/22124420/70401320-b5bd0600-19f4-11ea-97c3-c5b305cf4833.PNG">
 
 **Home:**
+
+Once the admin logins he/she can know the graphical representation of how the content he delivered reached the users.
 
 <img width="1080" alt="graph-admin" src="https://user-images.githubusercontent.com/22124420/70401314-b5246f80-19f4-11ea-9135-c4fd82eeb762.PNG">
 
 ## Additional information:
 **More Info:** 
- 
+
+ You can see more information about the application in the project.
+
 <img width="1080" alt="more info" src="https://user-images.githubusercontent.com/22124420/70023163-2333e700-155c-11ea-8b7b-04878ac75ecb.PNG">
 <img width="1080" alt="more info2" src="https://user-images.githubusercontent.com/22124420/70023164-2333e700-155c-11ea-8235-d01aa28944f3.PNG">
 <img width="1080" alt="more info3" src="https://user-images.githubusercontent.com/22124420/70023165-2333e700-155c-11ea-8d3e-6a4bb2b4ad17.PNG">
 
 **About us:** 
+
+Mail us for more ideas, questions or comments.
+
 <img width="1080" alt="team" src="https://user-images.githubusercontent.com/22124420/70401312-b5246f80-19f4-11ea-851f-84b6243ca71d.PNG">
 
-## Database used:
+## Functionalities implemented:
+
+* **_User and Admin Authentication_**
+* **_Firebase Storage_**
 
 <img width="1080" alt="firebase" src="https://user-images.githubusercontent.com/22124420/70401313-b5246f80-19f4-11ea-97cf-45aa5ba35094.PNG">
+
+* **_Youtube Player Integration_**
+* **_Camera Integration_**
+* **_Service calls to Face API using node_**
+* **_Graph Display of Emotions_**
+
+## Deployment:
+
+The application is deployed in Heroku under this url: http://moocanalyzer.herokuapp.com
+Anyone can access this application. Please let us know if any additional knowledge in this area. We would be happy to know more on this area and would love to work a lot on it in future.
+
+## Future Implementations:
+
+This application has a lot of focus areas where it can be developed in the future:
+* It can be implemented in the classroom-based environment.
+* It has wide range of applicability other that the education system, like the entertainment industry.
+* It can be used to categorize the videos based on the content the video provides like: Kids, Adults, etc.
+* It does not stop here. It goes on and on and on.......
 
 ## Responsibilities: 
 * Rohita: Created the user database structure in firebase database. Storing the information related to the user’s photos clicked which the user watches in the database. Showing the graph based on the emotions detected. Also, worked on the styling of the application. 
 * Working on the admin functionality where the video admin can see the cumulative emotions of all users
 * Madhuri:  Worked on the camera integration clicked pictures at respective places and worked on the service integration
-* Sahaja: Focused on UI changes wherever needed and worked on the integration part
+* Sahaja: Focused on U.I. changes wherever needed and worked on the integration part
 * Udaya: Worked on the admin functionality
 
 ## Code reference:
