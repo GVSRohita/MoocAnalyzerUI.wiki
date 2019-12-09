@@ -21,21 +21,29 @@ Description: The enhanced user-friendly pages are developed for the end user. Mu
 **Login:** 
 
  <img width="1080" alt="login" src="https://user-images.githubusercontent.com/22124420/70023169-2333e700-155c-11ea-950c-b840716c50b6.PNG">
+
 **Register:** 
 
  <img width="1080" alt="register" src="https://user-images.githubusercontent.com/22124420/70023166-2333e700-155c-11ea-916e-6922ac4a2eef.PNG">
+
 **Home: **
 
  <img width="1080" alt="home" src="https://user-images.githubusercontent.com/22124420/70023168-2333e700-155c-11ea-81d9-084850c70f0a.PNG">
+
 **More Info:** 
  
  <img width="1080" alt="more info" src="https://user-images.githubusercontent.com/22124420/70023163-2333e700-155c-11ea-8b7b-04878ac75ecb.PNG">
 <img width="1080" alt="more info2" src="https://user-images.githubusercontent.com/22124420/70023164-2333e700-155c-11ea-8235-d01aa28944f3.PNG">
 <img width="1080" alt="more info3" src="https://user-images.githubusercontent.com/22124420/70023165-2333e700-155c-11ea-8d3e-6a4bb2b4ad17.PNG">
+
 **About us:** 
+
 <img width="1080" alt="about us" src="https://user-images.githubusercontent.com/22124420/70023167-2333e700-155c-11ea-8eb6-319122e92052.PNG">
-### Implementation:
+
+## Implementation:
+
 The code for the increment is found in github here: https://github.com/GVSRohita/MoocAnpalyzerUI 
+
 ### Videos related to the project can be found here:
 https://www.youtube.com/watch?v=pcdSK1f2X-w&feature=youtu.be
 https://www.youtube.com/watch?v=DhPHqkXOlAk&feature=youtu.be
