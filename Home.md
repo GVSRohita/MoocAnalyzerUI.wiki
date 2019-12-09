@@ -83,7 +83,7 @@ Mail us for more ideas, questions or comments.
 
 ## Deployment:
 
-The application is deployed in Heroku under this url: http://moocanalyzer.herokuapp.com
+The application is deployed in Heroku under this url: http://mooc-analyzer.herokuapp.com
 Anyone can access this application. Please let us know if any additional knowledge in this area. We would be happy to know more on this area and would love to work a lot on it in future.
 
 ## Future Implementations:
